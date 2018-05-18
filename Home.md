@@ -7,9 +7,7 @@ The mnemonic system corresponds certain letters to digits. This is the current t
 
 **Current Table**
 0:s,z
-
 1:t,d
-
 2:n
 3:m
 4:r
